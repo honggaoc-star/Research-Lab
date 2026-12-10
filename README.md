@@ -32,6 +32,7 @@ The manuscript has its own publication and development record. It does not reope
 
 The essay collections contain reader-facing work that stands apart from the phase-specific or exploratory records from which some of it emerged.
 
+- [*AI as a Mirror of Humanity*](Essays/AI-as-a-Mirror-of-Humanity/README.md) — v1.0, published December 10, 2026.
 - [*Luck in a Puzzling World: An Essay*](Research-on-Luck/Essays/Luck-in-a-Puzzling-World/README.md) — v1.1, August 2026
 - [*World as a Puzzling System: An Essay*](Social-Systems/Essays/World-as-a-Puzzling-System/README.md) — v1.1, August 2026
 - [*Society as a System in Pursuit of Outcomes: An Essay*](Social-Systems/Essays/Society-as-a-System-in-Pursuit-of-Outcomes/README.md) — v1.1, September 2026
@@ -93,6 +94,7 @@ Connections across projects may be useful, but they are hypotheses or interpreti
 | Area | Status | Contents |
 |---|---|---|
 | [Working Papers](Working-Papers/README.md) | Seven public releases: four v1.1 and three v1.0 | Independent publishable papers and their research records |
+| [Independent Essays](Essays/README.md) | Public standalone essays | Reader-facing work outside an established project collection |
 | [Research on Luck](Research-on-Luck/README.md) | Phase I completed; Phase II active | Phase-specific research, evidence, conceptual development, and essay output |
 | [Dynamic Social Systems](Social-Systems/README.md) | Closed exploratory project | Preserved framework, formalization, evidence, validation, applications, critiques, and essays |
 | [Social Systems Synthesis](Social-Systems-Synthesis/README.md) | Completed manuscript | Accepted manuscript files and preserved draft-development record |
